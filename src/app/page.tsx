@@ -414,31 +414,55 @@ export default function Home() {
                 </div>
                 <h3>BudgetNest</h3>
                 <p className="project-subtitle">
-                  Personal finance web application
+                  Local-first personal finance web application
                 </p>
                 <p className="project-description">
-                  A personal finance workspace built to make everyday money
-                  management easier to organize, understand, and keep up with.
+                  A privacy-conscious finance workspace for tracking cash flow,
+                  organizing financial accounts, planning budgets, and
+                  monitoring savings and recurring commitments. Built with a
+                  local-first approach, keeping financial records in the
+                  user&apos;s browser rather than relying on a hosted financial
+                  data service.
                 </p>
                 <div className="project-detail-grid">
                   <div>
-                    <h4>Purpose</h4>
-                    <p>
-                      Bring budgets, accounts, transactions, savings goals,
-                      loans, subscriptions, and financial activity together in
-                      one focused workspace.
-                    </p>
-                  </div>
-                  <div>
-                    <h4>Project goals</h4>
+                    <h4>Core capabilities</h4>
                     <ul>
                       <li>
-                        Make budgets and everyday spending easier to follow.
+                        Manage multi-currency accounts, income, expenses, and
+                        account-to-account transfers.
                       </li>
-                      <li>Keep accounts and transactions organized.</li>
                       <li>
-                        Support savings goals and recurring financial
-                        commitments.
+                        Set account-specific budgets and monitor savings goals.
+                      </li>
+                      <li>
+                        Track loans, repayment history, subscriptions, and
+                        planned recurring transactions.
+                      </li>
+                      <li>
+                        Review cash flow, spending breakdowns, and monthly
+                        financial trends through reports.
+                      </li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h4>Engineering focus</h4>
+                    <ul>
+                      <li>
+                        Implement browser-based persistence with IndexedDB
+                        using Dexie.
+                      </li>
+                      <li>
+                        Structure financial rules and data access into
+                        maintainable domain and database layers.
+                      </li>
+                      <li>
+                        Support CSV transaction portability and versioned JSON
+                        backup and restore.
+                      </li>
+                      <li>
+                        Provide optional, user-initiated backups to a
+                        user-accessible Google Drive folder.
                       </li>
                     </ul>
                   </div>
@@ -450,11 +474,13 @@ export default function Home() {
                   gap={1}
                 >
                   {[
-                    "Next.js",
-                    "React",
+                    "Next.js 16",
+                    "React 19",
                     "TypeScript",
-                    "Node.js",
-                    "Supabase",
+                    "Material UI",
+                    "Dexie",
+                    "IndexedDB",
+                    "Node.js Testing",
                   ].map((item) => (
                     <Chip key={item} label={item} size="small" />
                   ))}
@@ -462,7 +488,7 @@ export default function Home() {
                 <div className="project-links">
                   <a
                     className="project-link"
-                    href="https://github.com/dsaldariega/personalized-budget-tracker"
+                    href="https://github.com/dsaldariega/budgetnest-web"
                     target="_blank"
                     rel="noreferrer"
                   >

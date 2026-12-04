@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function NotFound() {
   return (
     <main
@@ -21,7 +23,7 @@ export default function NotFound() {
         <p style={{ color: "#b7b7b7", marginBottom: "1.5rem" }}>
           The page may have moved, or the address may be incorrect.
         </p>
-        <a
+        <Link
           href="/"
           style={{
             display: "inline-block",
@@ -34,7 +36,7 @@ export default function NotFound() {
           }}
         >
           Back to homepage
-        </a>
+        </Link>
       </div>
     </main>
   );
